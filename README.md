@@ -1,4 +1,6 @@
-![make.fun badge](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)
+[![make.fun · u-azazex-sell-sunscreen-to-a-vampire-77171bae](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![rank](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/Kopler12/sunscreen-vampire/rank.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![reward](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/Kopler12/sunscreen-vampire/reward.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
 
 # Sell Sunscreen to a Vampire
 
@@ -6,9 +8,9 @@ A make.fun entry for **"Sell Sunscreen to a Vampire"** (`u-azazex-sell-sunscreen
 
 ## The entry
 
-> SPF 5000, dermatologist-tested on the undead: one dab and you can finally do brunch in the sun — no sizzle, no smoke, no dramatic cape-flap back into the shade.
+> SPF 5000 isn't makeup, it's daytime life insurance: one coat and sunrise stops being a death sentence — brunch outside, zero sizzle, zero ash pile, cape purely for fashion now.
 
-160 characters. The angle: for a vampire, sunburn isn't cosmetic — it's fatal — so sunscreen is daylight insurance. "Dermatologist-tested on the undead" gives the claim a deadpan clinical twist, and the payoff is the most ordinary daylight pleasure imaginable: brunch in the sun, no sizzle, no smoke, no dramatic cape-flap back into the shade.
+176 characters. The angle: for a vampire, sunburn isn't cosmetic — it's fatal — so sunscreen is daytime life insurance. One coat turns sunrise from a death sentence into brunch outside: no sizzle, no ash pile, and the cape survives purely as a fashion choice.
 
 ## How it works
 
